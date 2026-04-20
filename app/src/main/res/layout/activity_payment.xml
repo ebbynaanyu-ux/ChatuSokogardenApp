@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".PaymentActivity"
+    android:padding="15dp"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mpesa Payment"
+        android:textSize="40sp"
+        android:textAlignment="center"
+        android:backgroundTint="#09196B"
+        android:fontFamily="cursive"
+        android:layout_marginTop="10dp"
+        android:padding="12dp"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/txtproductname"
+        android:text="Product Name"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginTop="10dp"
+        android:fontFamily="casual"/>
+
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/txtdescription"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:layout_marginTop="10dp"
+        android:fontFamily="casual"
+        android:text="Product Description"/>
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ksh.0"
+        android:id="@+id/txtproductcost"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:textColor="#673AB7"
+        android:layout_marginTop="10dp"/>
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/phone"
+        android:hint="Enter phone 254XXXXXX"
+        android:textColorHint="#5E4DA6"
+        android:layout_marginTop="10dp"/>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/pay"
+        android:text="Pay"
+        android:layout_marginTop="10dp"
+        android:textSize="20sp"
+        android:backgroundTint="#724CD5"/>
+
+
+
+
+
+</LinearLayout>
